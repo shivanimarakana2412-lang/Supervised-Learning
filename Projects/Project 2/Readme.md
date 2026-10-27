@@ -402,7 +402,6 @@ A potential app workflow is:
 
 A deployment-ready version should preserve the fitted preprocessing steps and the model together, use the same feature names and order as training, and validate user inputs.
 
-**Deployment status:** Include `app.py` and the corresponding run instructions once the Streamlit application has been implemented and tested.
 
 ---
 
@@ -427,6 +426,8 @@ Project 2/
 │   └── House_Price_Regression_Theory.pdf
 │
 └── README.md
+│
+└── Streamlit_app.py
 ```
 
 ---
