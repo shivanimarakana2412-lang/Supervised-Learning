@@ -18,6 +18,23 @@
 </p>
 
 ---
+## 🎥 Project Explanation Video
+
+Want to understand how this project works?
+
+Watch the complete project walkthrough to explore the Machine Learning workflow, Python code, regression algorithms, model evaluation, best model selection, and Streamlit web application.
+
+[![Project Explanation Video](https://img.shields.io/badge/▶%20Watch%20Project%20Video-YouTube-red?style=for-the-badge&logo=video)](https://drive.google.com/file/d/1Kfx7O6vz_SkJ1zOiS6M-R3y5Nf_Aiymz/view?usp=drive_link)
+
+## 📌 Video Covers
+- Project Introduction and Structure
+- Data Loading and Exploratory Data Analysis
+- Feature Selection and Data Preprocessing
+- Regression Algorithms
+- Model Evaluation and Cross Validation
+- Hyperparameter Tuning
+- Final Model Performance
+- Model Saving and Streamlit Deployment
 
 ## 📌 Project Overview
 
@@ -388,22 +405,51 @@ For example, a property platform could allow a user to enter property details an
 
 ---
 
-## 🌐 Streamlit Deployment
 
-Streamlit can be used to create an interactive web application around the trained model.
+## 🌐 Streamlit Web Application
 
-A potential app workflow is:
+The trained Tuned RBF SVR model is integrated into an interactive web application using **Streamlit**.
 
-1. The user enters property characteristics.
-2. The application validates the inputs.
-3. The saved preprocessing pipeline transforms the input.
-4. The trained model generates a predicted price.
-5. The app displays the estimate in INR.
+The application allows users to enter property details and receive an estimated house price in Indian Rupees (INR).
 
-A deployment-ready version should preserve the fitted preprocessing steps and the model together, use the same feature names and order as training, and validate user inputs.
+### Application Features
 
+- Dark Navy and Blue user interface.
+- Interactive property input form.
+- House price prediction using the trained model.
+- Estimated price display.
+- Property details summary.
+- Basic input validation.
+- Reset functionality.
 
----
+### Application Workflow
+
+1. The user enters nine property features.
+2. The application validates the input values.
+3. The input data is prepared using the same feature names expected by the trained model.
+4. The saved preprocessing and prediction pipeline generates the estimated house price.
+5. The predicted price is displayed in INR.
+
+### Run the Application
+
+Install the required libraries:
+
+```bash
+pip install streamlit pandas scikit-learn joblib
+```
+
+Start the application:
+
+```bash
+python -m streamlit run Streamlit_app.py
+```
+
+The application will open locally, usually at:
+
+`http://localhost:8501`
+
+**Note:** The saved model and its preprocessing pipeline must be available in the expected project directory. The application uses the trained model rather than training a new model during prediction.
+
 
 ## 📁 Project Structure
 
@@ -415,6 +461,9 @@ Project 2/
 ├── Dataset/
 │   └── Advanced_Regression_HousePrice_...xlsx
 │
+├── Models/
+│   └── best_model.pkl
+│
 ├── Notebook/
 │   └── Robust_Regression_Engine.ipynb
 │
@@ -425,12 +474,11 @@ Project 2/
 ├── Theory/
 │   └── House_Price_Regression_Theory.pdf
 │
-└── README.md
-│
-└── Streamlit_app.py
+├── Streamlit_app.py
+├── README.md
+└── .gitignore
 ```
 
----
 
 
 ## ⚠️ Limitations and Future Improvements
