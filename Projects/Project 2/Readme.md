@@ -24,7 +24,7 @@ Want to understand how this project works?
 
 Watch the complete project walkthrough to explore the Machine Learning workflow, Python code, regression algorithms, model evaluation, best model selection, and Streamlit web application.
 
-[![Project Explanation Video](https://img.shields.io/badge/▶%20Watch%20Project%20Video-YouTube-red?style=for-the-badge&logo=video)](https://drive.google.com/file/d/1Kfx7O6vz_SkJ1zOiS6M-R3y5Nf_Aiymz/view?usp=drive_link)
+[![Project Explanation Video](https://img.shields.io/badge/▶%20Watch%20Project%20Video-video-red?style=for-the-badge&logo=video)](https://drive.google.com/file/d/1Kfx7O6vz_SkJ1zOiS6M-R3y5Nf_Aiymz/view?usp=drive_link)
 
 ## 📌 Video Covers
 - Project Introduction and Structure
