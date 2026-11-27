@@ -1,0 +1,23 @@
+
+RISK ALERT CLASSIFIER - FINAL EVALUATION SUMMARY
+
+Best Model by Evaluation Priority:
+Logistic Regression
+
+Accuracy: 1.0000
+Precision: 1.0000
+Recall: 1.0000
+F1-Score: 1.0000
+AUC-ROC: 1.0000
+
+False Positives: 0
+False Negatives: 0
+
+Evaluation Priority:
+1. Minimize False Negatives.
+2. Minimize False Positives.
+3. Prefer higher AUC-ROC.
+
+Note:
+This is a test-set comparison. Final model selection should
+also consider business requirements and independent validation.
