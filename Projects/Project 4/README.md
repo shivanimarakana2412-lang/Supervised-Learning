@@ -5,7 +5,16 @@ A machine learning project that identifies messages as **Legitimate or Spam** us
 
 The system implements K-Nearest Neighbors (KNN), Support Vector Machine (SVM), and Gaussian Naive Bayes to classify messages, compare model performance, and demonstrate probability-based predictions through an interactive Streamlit application.
 
+------
+## 🎥 Project Explanation Video
+
+Want to understand how this project works?
+
+Watch the complete project walkthrough to explore the Machine Learning workflow, Python code, regression algorithms, model evaluation, best model selection, and Streamlit web application.
+
+[![Project Explanation Video](https://img.shields.io/badge/▶%20Watch%20Project%20Video-video-red?style=for-the-badge&logo=video)](https://drive.google.com/drive/folders/1Hng1caUOmEbfSoZbjV87nwRS1NPhX0Al?usp=sharing)
 ---
+
 
 ## 📌 Project Overview
 

@@ -16,7 +16,16 @@
 &#x20; An end-to-end Machine Learning regression project that analyzes residential property characteristics, develops predictive models, and deploys the final XGBoost model through an interactive Streamlit application.
 </p>
 
+------
+## 🎥 Project Explanation Video
+
+Want to understand how this project works?
+
+Watch the complete project walkthrough to explore the Machine Learning workflow, Python code, regression algorithms, model evaluation, best model selection, and Streamlit web application.
+
+[![Project Explanation Video](https://img.shields.io/badge/▶%20Watch%20Project%20Video-video-red?style=for-the-badge&logo=video)](https://drive.google.com/drive/folders/1cwul0q_u1CnVJfmPfpe3zEivID2rZYDy?usp=sharing)
 ---
+
 
 ## ✦ Project Overview
 
